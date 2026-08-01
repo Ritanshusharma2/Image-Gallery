@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Image Gallery</h1>
+        <p>Browse 108 images by category with quick filters.</p>
+        <p class="gallery-stats" id="gallery-stats">Loading images...</p>
+      </header>
+
+      <section class="filters" aria-label="Image filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="cities">Cities</button>
+        <button class="filter-btn" data-filter="animals">Animals</button>
+        <button class="filter-btn" data-filter="technology">Technology</button>
+      </section>
+
+      <section class="gallery" id="gallery"></section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
